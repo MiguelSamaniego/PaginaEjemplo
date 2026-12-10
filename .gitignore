@@ -1,0 +1,31 @@
+# Este repositorio publica SOLO la web de Elektros y los datos que necesita para generarse.
+# Lista blanca: todo lo de la raíz queda fuera salvo lo que se habilita abajo. Así los documentos
+# internos del kit (análisis, mensajes para el dueño, scraper, material de Calíope) no se suben por error.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/README.md
+!/web/
+!/datos/
+!/imagenes/
+
+# Datos: solo el inventario y su plantilla (los demás archivos son de investigación interna)
+/datos/*
+!/datos/inventario.csv
+!/datos/categorias_por_validar.csv
+!/datos/plantilla_inventario.csv
+
+# Salidas del generador (se rehacen con node build.mjs)
+/web/preview/
+/web/dist/
+# Prototipo original del kit, ya no se usa
+/web/index.html
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,41 @@
+{
+  "_ayuda": "Datos del negocio que usa la web. Deja vacío (\"\") lo que no esté confirmado por el dueño: la web lo oculta en la versión publicada. Después de cambiar algo, ejecuta: node build.mjs",
+
+  "nombre": "Elektros",
+  "nombre_completo": "Elektros Ferrisariato Matriz",
+  "eslogan": "Material eléctrico, herramientas y ferretería",
+  "ciudad": "Loja",
+  "direccion": "18 de Noviembre y Pasaje Rodríguez",
+  "referencia": "Junto a la Puerta de la Ciudad",
+  "provincia": "Loja",
+  "pais": "EC",
+
+  "_desde": "Año en que empezó el negocio (según el RUC del SRI: 29-ene-1999). Se muestra como «Desde 1999» y «Más de 25 años». Vacío = no se muestra. Confirmar con el dueño.",
+  "desde": "1999",
+  "_giro": "Líneas de negocio que aparecen en la portada (máximo 3). Fuente: tesis UNL 2013 e Instagram @elektrosloja.",
+  "giro": ["Material eléctrico para instalaciones", "Herramientas y maquinaria", "Ferretería en general"],
+
+  "telefono": "+593997962454",
+  "telefono_visible": "099 796 2454",
+  "telefono_confirmado": false,
+
+  "_whatsapp": "Número en formato internacional sin + ni espacios (ej. 593997962454). Llénalo SOLO cuando el dueño confirme que es el WhatsApp oficial.",
+  "whatsapp": "",
+
+  "_horario": "Ejemplo: [{\"dias\": \"Lunes a sábado\", \"horas\": \"08:00 – 18:00\", \"schema\": \"Mo-Sa 08:00-18:00\"}]",
+  "horario": [],
+
+  "correo": "",
+  "facebook": "",
+  "instagram": "",
+  "tiktok": "",
+
+  "_url_base": "Dominio definitivo, ej. https://www.elektros.ec — necesario para el sitemap y las URL canónicas.",
+  "url_base": "",
+  "ruta_base": "/",
+
+  "_ga4_id": "ID de Google Analytics 4 (G-XXXXXXX). Vacío = sin analítica.",
+  "ga4_id": "",
+
+  "mapa_consulta": "18 de Noviembre y Pasaje Rodríguez, Loja, Ecuador"
+}
