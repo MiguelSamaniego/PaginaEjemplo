@@ -233,7 +233,7 @@ ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 ${PREVIEW ? '<div class="aviso-preview"><p>VISTA PREVIA INTERNA · NO PUBLICAR · Los productos marcados como pendientes aún no están validados por el dueño</p></div>' : ""}
 <div class="topbar"><div class="wrap">
-  <span><b>Matriz ${esc(cfg.ciudad)}</b><span class="solo-escritorio"> · ${esc(cfg.direccion)} · ${esc(cfg.referencia)}</span></span>
+  <span><b>Matriz ${esc(cfg.ciudad)}</b></span>
   ${TEL ? `<a href="tel:${esc(TEL)}">Llámanos: ${esc(telVisible)}</a>` : ""}
 </div></div>
 <header class="cabecera"><div class="wrap">
@@ -356,14 +356,13 @@ paginas["index.html"] = layout({
   ${hayImg("hero.webp") ? `<div class="hero-fondo"><img src="${img("hero.webp")}"${heroSrcset ? ` srcset="${heroSrcset}" sizes="100vw"` : ""} alt="" fetchpriority="high" decoding="async"></div>` : ""}
   <div class="wrap"><div class="hero-texto">
     <span class="kicker">Matriz ${esc(cfg.ciudad)} · ${esc(cfg.referencia)}</span>
-    <h1>Material eléctrico y ferretería <em>para tu obra</em></h1>
+    <h1>Herramientas eléctricas y ferretería <em>en general</em></h1>
     <p class="lead">Arma tu lista, envíanosla y te confirmamos precio y disponibilidad. Atención en el centro de ${esc(cfg.ciudad)}.</p>
     <div class="acciones">
       <a class="btn btn-amarillo" href="${u("catalogo/")}">Ver catálogo${icono("flecha")}</a>
       <a class="btn btn-borde" href="${u("cotizacion/")}">Pedir cotización</a>
     </div>
     <div class="hero-datos">
-      <span>${icono("pin")}${esc(cfg.direccion)}</span>
       ${TEL ? `<span>${icono("telefono")}${esc(telVisible)}</span>` : ""}
       ${DESDE ? `<span>${icono("medalla")}Desde ${DESDE}</span>` : ""}
     </div>
@@ -373,7 +372,7 @@ paginas["index.html"] = layout({
 <section class="ventajas" aria-label="Por qué ${esc(cfg.nombre)}"><div class="wrap"><ul>
   <li>${icono("lista")}<span>Cotización sin compromiso<small>Envíanos tu lista completa</small></span></li>
   <li>${icono(WA ? "chat" : "telefono")}<span>${WA ? "Atención por WhatsApp" : "Atención por teléfono"}<small>${esc(telVisible)}</small></span></li>
-  <li>${icono("pin")}<span>En el centro de ${esc(cfg.ciudad)}<small>${esc(cfg.referencia)}</small></span></li>
+  <li>${icono("pin")}<span>${esc(cfg.referencia)}<small>En la calle 18 de Noviembre</small></span></li>
   ${DESDE ? `<li>${icono("medalla")}<span>Más de ${ANIOS} años<small>Atendiendo en ${esc(cfg.ciudad)} desde ${DESDE}</small></span></li>` : ""}
 </ul></div></section>
 
@@ -382,7 +381,7 @@ paginas["index.html"] = layout({
   <div data-aparecer>
     <span class="kicker">${DESDE ? `Desde ${DESDE} en ${esc(cfg.ciudad)}` : `Ferretería en ${esc(cfg.ciudad)}`}</span>
     <h2>${DESDE ? `Más de ${ANIOS} años abasteciendo obras en ${esc(cfg.ciudad)}` : `Tu ferretería en el centro de ${esc(cfg.ciudad)}`}</h2>
-    <p>${DESDE ? `${esc(cfg.nombre)} atiende en ${esc(cfg.ciudad)} desde ${DESDE}. ` : ""}En nuestra matriz, ${esc(cfg.referencia.charAt(0).toLowerCase() + cfg.referencia.slice(1))}, atendemos a electricistas, maestros de obra y familias que necesitan material para su proyecto.</p>
+    <p>${DESDE ? `Desde ${DESDE}, somos` : "Somos"} parte de los proyectos que construyen el futuro de ${esc(cfg.ciudad)}, acompañando a familias, profesionales, emprendedores e industrias en cada etapa de sus obras.</p>
     ${DESDE ? chipPreview("Año tomado del registro del SRI · confirmar con el dueño") : ""}
     ${giro.length ? `<ul class="giro">${giro.map((g, i) => `<li>${icono(["electricidad", "herramientas", "caja"][i] || "check")}${esc(g)}</li>`).join("")}</ul>` : ""}
     <div class="acciones"><a class="enlace-flecha" href="${u("contacto/")}">Cómo llegar a la tienda${icono("flecha")}</a></div>

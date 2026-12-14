@@ -23,7 +23,10 @@
   "whatsapp": "",
 
   "_horario": "Ejemplo: [{\"dias\": \"Lunes a sábado\", \"horas\": \"08:00 – 18:00\", \"schema\": \"Mo-Sa 08:00-18:00\"}]",
-  "horario": [],
+  "horario": [
+    { "dias": "Lunes a sábado", "horas": "08:00 – 19:00", "schema": "Mo-Sa 08:00-19:00" },
+    { "dias": "Domingo", "horas": "09:00 – 13:00", "schema": "Su 09:00-13:00" }
+  ],
 
   "correo": "",
   "facebook": "",
